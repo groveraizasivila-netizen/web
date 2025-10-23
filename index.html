@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es_ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">NATALYA</div>
+            <ul class="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#Productos">Productos</a></li>
+                <li><a href="#Contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h1>Bienvenidos</h1>
+            <p>las mejores casas a los mejores precios</p>
+            <button class="cta-button">ver requisitos</button>
+        </section>
+        <section id="Productos">
+            <h2>Propiedades Destacadas</h2>
+            <div class="propiedades-grid">
+                <div class="propiedad-card">
+            <img src="img/portada1.jpg" alt="Casa moderna con piscina">
+
+            <div class="propiedad-info">
+             <h3>Villa Moderna</h3>
+                <p class="precio">$3,500</p>
+                <p class="descripcion">Hermosa villa con piscina y jardín.</p>
+                <button class="btn-detalles" onclick="window.location.href='login.html'">
+                Ver Detalles
+                </button>
+            </div>
+            </div>
+                 <div class="propiedad-card">
+                <img src="img/propiedad2.jpeg" alt="Casa moderna con piscina">
+
+                    <div class="propiedad-info">
+                        <h3>Villa Moderna</h3>
+                        <p class="precio">$3,500</p>
+                        <p class="descripcion">Hermosa villa con piscina y jardín.</p>
+                        <button class="btn-detalles" onclick="window.location.href='login.html'">
+                        Ver Detalles
+                        </button>
+                        </div>
+                    </div>
+                 <div class="propiedad-card">
+                    <img src="img/propiedad3.jpeg" alt="casa moderna con picina">
+
+                   <div class="propiedad-info">
+                        <h3>Villa Moderna</h3>
+                        <p class="precio">$3,500</p>
+                        <p class="descripcion">Hermosa villa con piscina y jardín.</p>
+                        <button class="btn-detalles" onclick="window.location.href='login.html'">
+                        Ver Detalles
+                        </button>
+                </div>
+            </div>
+        </section>
+        <section id="Contacto">
+            <h2>Contacto</h2>
+                <form id="contactoForm">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tucorreo@example.com" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar</button>
+</form>
+
+<!-- Mensaje de confirmación -->
+<p id="mensajeConfirmacion" style="color: green; display: none;">
+  ✅ Formulario guardado correctamente.
+</p>
+
+<script>
+  const form = document.getElementById('contactoForm');
+  const mensaje = document.getElementById('mensajeConfirmacion');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // Evita que se recargue la página
+    mensaje.style.display = 'block'; // Muestra el mensaje
+    form.reset(); // Limpia los campos del formulario
+  });
+</script>
+        </section>
+    </main>
+    <footer class="footer">
+  <div class="col">
+  <a href="https://www.facebook.com/tochigrover.aizas"
+     class="text-decoration-none text-white"
+     target="_blank"
+     rel="noopener noreferrer">
+    <i class="bi bi-facebook"></i> Facebook
+  </a>
+</div>
+
+  <div class="col">
+    <a href="https://api.whatsapp.com/send?phone=59165471245" class="text-decoration-none text-white" target="_blank">
+      <i class="bi bi-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+
+  <div class="col">
+    <a href="https://www.instagram.com/tochigrover.aizas" class="text-decoration-none text-white">
+      <i class="bi bi-instagram"></i> Instagram
+    </a>
+  </div>
+</footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
